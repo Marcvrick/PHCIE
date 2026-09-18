@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-02",
+  "libelle": "Samedi 2 janvier 2027",
+  "cartes": [
+    {
+      "pharmacie": "DES FORGES",
+      "ville": "Inzinzac-Lochrist",
+      "label": "Garde du samedi",
+      "secteur_code": "561021",
+      "secteur_communes": "Quéven, Hennebont, Guidel…"
+    },
+    {
+      "pharmacie": "FORTIN - LE CARPENTIER - PHCIE DE LANN GAZEC",
+      "ville": "Lanester",
+      "label": "Garde du samedi",
+      "secteur_code": "561020",
+      "secteur_communes": "Lorient, Lanester, Ploemeur, Larmor-Plage"
+    }
+  ]
+}
