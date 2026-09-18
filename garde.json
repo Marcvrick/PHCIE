@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-19",
+  "libelle": "Samedi 19 décembre 2026",
+  "cartes": [
+    {
+      "pharmacie": "DU CENTRE DE GUIDEL",
+      "ville": "Guidel",
+      "label": "Garde du samedi",
+      "secteur_code": "561021",
+      "secteur_communes": "Quéven, Hennebont, Guidel…"
+    },
+    {
+      "pharmacie": "MAIRIE - PHCIE DE L'ÉGLISE",
+      "ville": "Ploemeur",
+      "label": "Garde du samedi",
+      "secteur_code": "561020",
+      "secteur_communes": "Lorient, Lanester, Ploemeur, Larmor-Plage"
+    }
+  ]
+}
