@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-26",
+  "libelle": "Samedi 26 décembre 2026",
+  "cartes": [
+    {
+      "pharmacie": "DE CLEGUER",
+      "ville": "Cléguer",
+      "label": "Garde du samedi",
+      "secteur_code": "561021",
+      "secteur_communes": "Quéven, Hennebont, Guidel…"
+    },
+    {
+      "pharmacie": "GUILY",
+      "ville": "Ploemeur",
+      "label": "Garde du samedi",
+      "secteur_code": "561020",
+      "secteur_communes": "Lorient, Lanester, Ploemeur, Larmor-Plage"
+    }
+  ]
+}
