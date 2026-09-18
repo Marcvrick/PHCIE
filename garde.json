@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-05",
+  "libelle": "Samedi 5 décembre 2026",
+  "cartes": [
+    {
+      "pharmacie": "KERGROIX",
+      "ville": "Hennebont",
+      "label": "Garde du samedi",
+      "secteur_code": "561021",
+      "secteur_communes": "Quéven, Hennebont, Guidel…"
+    },
+    {
+      "pharmacie": "MICHEL RUA DE LIMA - PHCIE DE LA GARE",
+      "ville": "Lorient",
+      "label": "Garde du samedi",
+      "secteur_code": "561020",
+      "secteur_communes": "Lorient, Lanester, Ploemeur, Larmor-Plage"
+    }
+  ]
+}
