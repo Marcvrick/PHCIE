@@ -1,7 +1,7 @@
 # Pharmacie Charnal - Quéven
 
 > Language: fr
-> Last updated: 2026-11-30
+> Last updated: 2026-12-05
 > Sitemap: https://www.pharmaciecharnal.com/sitemap.xml
 
 > Pharmacie familiale indépendante à Quéven (Morbihan, Bretagne) depuis 1984. Délivrance d'ordonnances, vaccinations, livraison à domicile, parapharmacie et produits naturels.
@@ -56,6 +56,7 @@ Quéven, Lorient, Lanester, Hennebont et communes environnantes du Morbihan.
 - [Quel programme naturel est fait pour vous?](https://www.pharmaciecharnal.com/Quizzes/quiz-produits-naturels.html)
 
 ## Articles récents
+- [Brosse à dents électrique ou manuelle: est-ce vraiment mieux, et laquelle offrir?](https://www.pharmaciecharnal.com/blog/46-brosse-dents-electrique/brosse-a-dents-electrique-ou-manuelle-queven.html)
 
 - [Toux sèche ou toux grasse: quel sirop choisir, et lequel éviter?](https://www.pharmaciecharnal.com/blog/45-toux-seche-toux-grasse/toux-seche-ou-grasse-quel-sirop-queven.html)
 - [Arrêter de fumer: quel dosage de patch ou de gomme, et ce qui est remboursé?](https://www.pharmaciecharnal.com/blog/39-arreter-de-fumer/arreter-de-fumer-dosage-patch-rembourse-queven.html)

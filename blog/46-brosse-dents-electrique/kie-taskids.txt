@@ -1,0 +1,4 @@
+KIE gpt-image-2-text-to-image, 2026-12-05
+hero 3:2 2K taskId=18520bc7c5aa33cfa06e0b296b6ba135
+infographie 3:4 2K taskId=570d46b43330a992051be0e49c4c14cc
+hero 3:2 2K retry taskId=84141fd788437662f51c09d9e249645c (1er tirage bloqué en generating)

@@ -4,7 +4,7 @@
   <!-- Page d'accueil -->
   <url>
     <loc>https://www.pharmaciecharnal.com/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
 
   <!-- Pages principales -->
@@ -15,7 +15,7 @@
 
   <url>
     <loc>https://www.pharmaciecharnal.com/services.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
 
   <!-- Pages de service dédiées -->
@@ -51,22 +51,22 @@
 
   <url>
     <loc>https://www.pharmaciecharnal.com/blog.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
 
   <url>
     <loc>https://www.pharmaciecharnal.com/contact.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
 
   <url>
     <loc>https://www.pharmaciecharnal.com/recrutement-preparatrice-pharmacie-queven.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
 
   <url>
     <loc>https://www.pharmaciecharnal.com/annuaire-sante.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
 
   <url>
@@ -110,8 +110,13 @@
 
   <!-- Articles de blog -->
   <url>
+    <loc>https://www.pharmaciecharnal.com/blog/46-brosse-dents-electrique/brosse-a-dents-electrique-ou-manuelle-queven.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+
+  <url>
     <loc>https://www.pharmaciecharnal.com/blog/45-toux-seche-toux-grasse/toux-seche-ou-grasse-quel-sirop-queven.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
 
   <url>

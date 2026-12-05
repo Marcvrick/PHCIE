@@ -5,13 +5,21 @@
     <link>https://www.pharmaciecharnal.com</link>
     <description>Au comptoir de la Pharmacie Charnal a Queven : conseils sante, prevention hiver, vaccinations, phytotherapie, dermatologie. Articles rediges par nos pharmaciens.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Tue, 24 Nov 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://www.pharmaciecharnal.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.pharmaciecharnal.com/images/pharmacie-charnal-logo.png</url>
       <title>Blog Pharmacie Charnal - Au comptoir</title>
       <link>https://www.pharmaciecharnal.com</link>
     </image>
+
+    <item>
+      <title>Brosse a dents electrique ou manuelle : est-ce vraiment mieux, et laquelle offrir ?</title>
+      <link>https://www.pharmaciecharnal.com/blog/46-brosse-dents-electrique/brosse-a-dents-electrique-ou-manuelle-queven.html</link>
+      <guid>https://www.pharmaciecharnal.com/blog/46-brosse-dents-electrique/brosse-a-dents-electrique-ou-manuelle-queven.html</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Une brosse electrique retire un peu plus de plaque, surtout pour ceux qui brossent vite, appuient trop fort ou ont du mal a tenir la brosse. Oscillo-rotative ou sonique, les quatre criteres pour l'offrir, et l'age pour un enfant.</description>
+    </item>
 
     <item>
       <title>Toux seche ou toux grasse : quel sirop choisir, et lequel eviter ?</title>
